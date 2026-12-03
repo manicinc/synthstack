@@ -397,7 +397,7 @@ CREATE TABLE api_key_usage (
 **Fields:**
 - `api_key_id`: Which user key was used
 - `provider`: openai, anthropic, etc.
-- `model`: Actual model used (gpt-4, claude-3-opus, etc.)
+- `model`: Actual model used (gpt-4, claude-opus-5-5, etc.)
 - `*_tokens`: Token counts from provider
 - `estimated_cost_cents`: Calculated cost
 

@@ -36,8 +36,8 @@ Required for: `synthstack-agent`, `synthstack-copilot`, AI-powered nodes
 **Supported Models:**
 - `gpt-4o` - Most capable, best for complex tasks
 - `gpt-4o-mini` - Fast and cost-effective
-- `gpt-4-turbo` - Good balance of speed and capability
-- `gpt-3.5-turbo` - Fastest, lowest cost
+- `gpt-6.2-sol` - Good balance of speed and capability
+- `gpt-6-luna` - Fastest, lowest cost
 
 ### Anthropic (Claude)
 
@@ -56,9 +56,9 @@ Required for: `synthstack-agent` with Claude models
 3. Click **Save**
 
 **Supported Models:**
-- `claude-3-5-sonnet-20241022` - Best for most tasks
-- `claude-3-opus-20240229` - Most capable
-- `claude-3-haiku-20240307` - Fastest
+- `claude-sonnet-5-5` - Best for most tasks
+- `claude-opus-5-5` - Most capable
+- `claude-haiku-5-5` - Fastest
 
 ## Messaging Integrations
 

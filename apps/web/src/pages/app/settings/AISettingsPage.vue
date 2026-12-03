@@ -407,11 +407,11 @@ const availableAgents = [
 
 // Available models for overrides
 const availableModels = [
-  { label: 'GPT-4 Turbo', value: 'gpt-4-turbo' },
+  { label: 'GPT-6.2 Sol', value: 'gpt-6.2-sol' },
   { label: 'GPT-4o', value: 'gpt-4o' },
   { label: 'GPT-4o Mini', value: 'gpt-4o-mini' },
-  { label: 'Claude 3.5 Sonnet', value: 'claude-3-5-sonnet-20241022' },
-  { label: 'Claude 3 Haiku', value: 'claude-3-haiku-20240307' }
+  { label: 'Claude Sonnet 5.5', value: 'claude-sonnet-5-5' },
+  { label: 'Claude Haiku 5.5', value: 'claude-haiku-5-5' }
 ]
 
 // Get tier color

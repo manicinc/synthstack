@@ -10,7 +10,7 @@ describe('GenerationController', () => {
   const mockTextResult = {
     id: 'text-123',
     content: 'Generated text content',
-    model: 'gpt-3.5-turbo',
+    model: 'gpt-6-luna',
     tokens_used: 150,
     processing_time_ms: 500,
   };
@@ -25,8 +25,8 @@ describe('GenerationController', () => {
 
   const mockModels = {
     text: [
-      { id: 'gpt-3.5-turbo', credits_per_use: 1 },
-      { id: 'gpt-4-turbo', credits_per_use: 3 },
+      { id: 'gpt-6-luna', credits_per_use: 1 },
+      { id: 'gpt-6.2-sol', credits_per_use: 3 },
       { id: 'gpt-4', credits_per_use: 5 },
     ],
     image: [
@@ -66,7 +66,7 @@ describe('GenerationController', () => {
       expect(result.success).toBe(true);
       expect(result.id).toBe('text-123');
       expect(result.content).toBe('Generated text content');
-      expect(result.model).toBe('gpt-3.5-turbo');
+      expect(result.model).toBe('gpt-6-luna');
       expect(result.tokens_used).toBe(150);
     });
 
@@ -191,7 +191,7 @@ describe('ChatController', () => {
       completion_tokens: 20,
       total_tokens: 30,
     },
-    model: 'gpt-3.5-turbo',
+    model: 'gpt-6-luna',
   };
 
   beforeEach(async () => {
@@ -224,7 +224,7 @@ describe('ChatController', () => {
       expect(result.success).toBe(true);
       expect(result.id).toBe('chat-789');
       expect(result.content).toBe('Hello! How can I help?');
-      expect(result.model).toBe('gpt-3.5-turbo');
+      expect(result.model).toBe('gpt-6-luna');
     });
 
     it('should pass all parameters to service', async () => {

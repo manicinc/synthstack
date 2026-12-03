@@ -314,7 +314,7 @@ Choose the AI model per conversation:
 
 ### Slow Responses
 
-1. Try a faster model (gpt-4o-mini, claude-3-haiku)
+1. Try a faster model (gpt-4o-mini, claude-haiku-5-5)
 2. Reduce max tokens setting
 3. Check for complex workflow executions
 

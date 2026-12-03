@@ -41,8 +41,9 @@ export class AnthropicAdapter extends BaseLLMAdapter {
       // Anthropic doesn't have a simple validation endpoint
       // Make a minimal request
       await this.client.messages.create({
-        model: 'claude-3-haiku-20240307',
+        model: 'claude-haiku-5-5',
         max_tokens: 1,
+        ...{ output_config: { effort: 'low' as const } },
         messages: [{ role: 'user', content: 'Hi' }],
       });
       return true;
@@ -76,8 +77,9 @@ export class AnthropicAdapter extends BaseLLMAdapter {
           content: msg.content,
         })),
         max_tokens: options.maxTokens || model.maxOutputTokens,
-        temperature: options.temperature ?? 0.7,
-        top_p: options.topP,
+        ...(['claude-haiku-5-5', 'claude-sonnet-5-5', 'claude-opus-5-5'].includes(model.id)
+          ? { output_config: { effort: 'low' as const } }
+          : { temperature: options.temperature ?? 0.7, top_p: options.topP }),
         stop_sequences: options.stop,
         tools,
         stream: false,
@@ -159,8 +161,9 @@ export class AnthropicAdapter extends BaseLLMAdapter {
           content: msg.content,
         })),
         max_tokens: options.maxTokens || model.maxOutputTokens,
-        temperature: options.temperature ?? 0.7,
-        top_p: options.topP,
+        ...(['claude-haiku-5-5', 'claude-sonnet-5-5', 'claude-opus-5-5'].includes(model.id)
+          ? { output_config: { effort: 'low' as const } }
+          : { temperature: options.temperature ?? 0.7, top_p: options.topP }),
         stop_sequences: options.stop,
         tools,
         stream: true,
@@ -203,6 +206,10 @@ export class AnthropicAdapter extends BaseLLMAdapter {
             break;
 
           case 'message_delta':
+            if (String(event.delta.stop_reason) === 'refusal') {
+              yield { type: 'error', error: 'Claude refused the request' };
+              return;
+            }
             if (event.usage) {
               yield {
                 type: 'done',
@@ -229,6 +236,8 @@ export class AnthropicAdapter extends BaseLLMAdapter {
     reason: string | null
   ): 'stop' | 'length' | 'tool_calls' | 'content_filter' | 'error' {
     switch (reason) {
+      case 'refusal':
+        return 'content_filter';
       case 'end_turn':
         return 'stop';
       case 'max_tokens':

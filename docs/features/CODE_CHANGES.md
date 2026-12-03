@@ -102,7 +102,7 @@ Content-Type: application/json
           "reason": "Add null check and fallback"
         }
       ],
-      "aiModel": "claude-sonnet-4-20250514",
+      "aiModel": "claude-sonnet-5-5",
       "aiReasoning": "The findById method currently returns undefined..."
     },
     "diffPreview": [
@@ -161,7 +161,7 @@ Authorization: Bearer <token>
       "description": "...",
       "status": "pending_approval",
       "fileChanges": [...],
-      "aiModel": "claude-sonnet-4-20250514",
+      "aiModel": "claude-sonnet-5-5",
       "aiReasoning": "...",
       "createdAt": "2025-01-15T10:30:00Z"
     },

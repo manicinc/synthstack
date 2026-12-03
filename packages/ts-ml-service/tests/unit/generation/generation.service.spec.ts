@@ -56,7 +56,7 @@ describe('GenerationService', () => {
           message: { content: 'Generated text response' },
         },
       ],
-      model: 'gpt-3.5-turbo',
+      model: 'gpt-6-luna',
       usage: { total_tokens: 150 },
     };
 
@@ -71,7 +71,7 @@ describe('GenerationService', () => {
 
       expect(result).toHaveProperty('id');
       expect(result.content).toBe('Generated text response');
-      expect(result.model).toBe('gpt-3.5-turbo');
+      expect(result.model).toBe('gpt-6-luna');
       expect(result.tokens_used).toBe(150);
       expect(result.processing_time_ms).toBeGreaterThanOrEqual(0);
     });
@@ -258,7 +258,7 @@ describe('GenerationService', () => {
           finish_reason: 'stop',
         },
       ],
-      model: 'gpt-3.5-turbo',
+      model: 'gpt-6-luna',
       usage: {
         prompt_tokens: 10,
         completion_tokens: 20,
@@ -277,7 +277,7 @@ describe('GenerationService', () => {
 
       expect(result).toHaveProperty('id');
       expect(result.content).toBe('Hello! How can I help?');
-      expect(result.model).toBe('gpt-3.5-turbo');
+      expect(result.model).toBe('gpt-6-luna');
     });
 
     it('should include usage information', async () => {
