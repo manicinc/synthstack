@@ -39,7 +39,7 @@ export type TaskType =
 // ============================================
 
 export interface ModelConfig {
-  /** Model identifier (e.g., 'gpt-4o', 'claude-3-5-sonnet-20241022') */
+  /** Model identifier (e.g., 'gpt-4o', 'claude-sonnet-5-5') */
   id: string;
   /** Display name */
   name: string;

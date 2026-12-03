@@ -707,7 +707,7 @@ describe('SynthStack HTTP Node', () => {
    ```json
    {
      "type": "synthstack-anthropic",
-     "model": "claude-3-5-sonnet-20241022",
+     "model": "claude-sonnet-5-5",
      "temperature": 0.3,
      "system": "You are a code reviewer. Analyze the diff and provide constructive feedback."
    }

@@ -149,8 +149,9 @@ async function validateAnthropicKey(apiKey: string): Promise<{ valid: boolean; e
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({
-        model: 'claude-3-haiku-20240307',
+        model: 'claude-haiku-5-5',
         max_tokens: 1,
+        output_config: { effort: 'low' },
         messages: [{ role: 'user', content: 'Hi' }],
       }),
     });

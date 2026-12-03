@@ -113,7 +113,7 @@ The cost tracking system uses these tables:
 ### `llm_usage_log`
 Logs every LLM API request:
 - `provider` - openai, anthropic, openrouter
-- `model` - gpt-4o, claude-3-5-sonnet, etc.
+- `model` - gpt-4o, claude-sonnet-5-5, etc.
 - `tier` - cheap, standard, premium
 - `prompt_tokens`, `completion_tokens`, `total_tokens`
 - `estimated_cost_cents` - Cost in cents

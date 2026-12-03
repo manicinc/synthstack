@@ -156,7 +156,7 @@ import { createMockLLMRouter } from '../../test/helpers.js';
 
 const mockLLMRouter = createMockLLMRouter({
   streamResponse: 'Generated code here...',
-  model: 'claude-sonnet-4-20250514',
+  model: 'claude-sonnet-5-5',
 });
 ```
 

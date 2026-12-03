@@ -34,7 +34,7 @@ export const TEST_AI_SETTINGS: Record<string, TestAISettings> = {
 
   customModel: {
     userId: '00000000-0000-0000-0000-000000000005',
-    globalModel: 'claude-opus-4-20250514',
+    globalModel: 'claude-opus-5-5',
     globalModelTier: 'premium',
     agentModelOverrides: {},
     defaultTemperature: 0.7,
@@ -46,12 +46,12 @@ export const TEST_AI_SETTINGS: Record<string, TestAISettings> = {
 
   withOverrides: {
     userId: '00000000-0000-0000-0000-000000000003',
-    globalModel: 'claude-sonnet-4-20250514',
+    globalModel: 'claude-sonnet-5-5',
     globalModelTier: 'standard',
     agentModelOverrides: {
-      developer: 'claude-opus-4-20250514',
+      developer: 'claude-opus-5-5',
       researcher: 'gpt-4o',
-      analyst: 'claude-3-haiku-20240307',
+      analyst: 'claude-haiku-5-5',
     },
     defaultTemperature: 0.5,
     maxContextTokens: 16000,
@@ -74,11 +74,11 @@ export const TEST_AI_SETTINGS: Record<string, TestAISettings> = {
 
   premium: {
     userId: '00000000-0000-0000-0000-000000000006',
-    globalModel: 'claude-opus-4-20250514',
+    globalModel: 'claude-opus-5-5',
     globalModelTier: 'premium',
     agentModelOverrides: {
-      developer: 'o1',
-      strategist: 'claude-opus-4-20250514',
+      developer: 'gpt-6.2-sol',
+      strategist: 'claude-opus-5-5',
     },
     defaultTemperature: 0.8,
     maxContextTokens: 32000,
@@ -115,7 +115,7 @@ export const TEST_AI_SETTINGS_UPDATES: Record<string, TestAISettingsUpdate> = {
 
   addOverride: {
     agentModelOverrides: {
-      developer: 'claude-opus-4-20250514',
+      developer: 'claude-opus-5-5',
     },
   },
 
@@ -126,10 +126,10 @@ export const TEST_AI_SETTINGS_UPDATES: Record<string, TestAISettingsUpdate> = {
   },
 
   fullUpdate: {
-    globalModel: 'claude-opus-4-20250514',
+    globalModel: 'claude-opus-5-5',
     globalModelTier: 'premium',
     agentModelOverrides: {
-      developer: 'o1',
+      developer: 'gpt-6.2-sol',
       researcher: 'gpt-4o',
     },
     defaultTemperature: 0.6,
@@ -182,9 +182,9 @@ export const TEST_AI_SETTINGS_DB_ROWS: Record<string, TestAISettingsDBRow> = {
   existing: {
     id: '00000000-0000-0000-0000-000000000301',
     user_id: '00000000-0000-0000-0000-000000000002',
-    global_model: 'claude-sonnet-4-20250514',
+    global_model: 'claude-sonnet-5-5',
     global_model_tier: 'standard',
-    agent_model_overrides: { developer: 'claude-opus-4-20250514' },
+    agent_model_overrides: { developer: 'claude-opus-5-5' },
     default_temperature: 0.7,
     max_context_tokens: 8000,
     include_project_context: true,
@@ -197,7 +197,7 @@ export const TEST_AI_SETTINGS_DB_ROWS: Record<string, TestAISettingsDBRow> = {
   premium: {
     id: '00000000-0000-0000-0000-000000000302',
     user_id: '00000000-0000-0000-0000-000000000005',
-    global_model: 'claude-opus-4-20250514',
+    global_model: 'claude-opus-5-5',
     global_model_tier: 'premium',
     agent_model_overrides: {},
     default_temperature: 0.5,

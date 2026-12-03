@@ -56,7 +56,7 @@ async function mockCopilotAPIs(page: import('@playwright/test').Page) {
           enabled: true,
           available: true,
           model: 'gpt-4',
-          fallbackModel: 'gpt-3.5-turbo',
+          fallbackModel: 'gpt-6-luna',
           embeddingModel: 'text-embedding-3-small',
           providers: ['openai'],
         },

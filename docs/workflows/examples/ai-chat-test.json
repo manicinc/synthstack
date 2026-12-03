@@ -110,7 +110,7 @@
         "type": "comment",
         "z": "ai-chat-test-flow",
         "name": "Setup Instructions",
-        "info": "## Before running:\n\n1. Go to Settings > Integrations\n2. Add your OpenAI or Anthropic API key\n3. Return here and click the Test Prompt button\n\n## Customization:\n\n- Double-click the AI Agent node to change:\n  - Agent type (CEO, CTO, CMO, etc.)\n  - Model (gpt-4o, claude-3-sonnet, etc.)\n  - Temperature and max tokens\n\n- Edit the Inject node to change the prompt",
+        "info": "## Before running:\n\n1. Go to Settings > Integrations\n2. Add your OpenAI or Anthropic API key\n3. Return here and click the Test Prompt button\n\n## Customization:\n\n- Double-click the AI Agent node to change:\n  - Agent type (CEO, CTO, CMO, etc.)\n  - Model (gpt-4o, claude-sonnet-5-5, etc.)\n  - Temperature and max tokens\n\n- Edit the Inject node to change the prompt",
         "x": 170,
         "y": 220,
         "wires": []
