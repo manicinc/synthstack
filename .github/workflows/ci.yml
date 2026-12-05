@@ -17,6 +17,11 @@ on:
   pull_request:
     branches: ["main", "master", "develop"]
 
+# A newer push to a pull request cancels its older run; a push to a branch never cancels.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 env:
   NODE_VERSION: "20"
   PNPM_VERSION: "9"
