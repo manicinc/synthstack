@@ -269,8 +269,8 @@ importers:
         specifier: ^3.0.3
         version: 3.0.3
       nodemailer:
-        specifier: ^7.0.11
-        version: 7.0.11
+        specifier: ^10.1.4
+        version: 10.1.4
       openai:
         specifier: ^6.10.0
         version: 6.14.0(ws@8.18.3)(zod@3.25.76)
@@ -2017,20 +2017,20 @@ packages:
     resolution: {integrity: sha512-5ah5FqZG4pOoHjkvs8mjtv+gPKYU0zCISaYNjBNNqYiaITxW8ZtVih3GS/oTOqN8d9/mDLyrjD46GBApNxmlsA==}
     engines: {node: '>= 16'}
 
-  '@intlify/message-compiler@12.0.0-alpha.16':
-    resolution: {integrity: sha512-3ku2dA3d+2Uh5xqU4i7V3CE94VYxdEpPkTku/ub2wcfoFs4kcQ1208nf0Pd7Itrse5UFF95yDjHbQe5/cpoTSQ==}
+  '@intlify/message-compiler@12.0.0-alpha.17':
+    resolution: {integrity: sha512-Mpo8FETPpRVXlFBcM8UQafyKx8MhSNN4jXWrWeod6VzrckHrlp4XQdWvhqXO5ZY04RRxcSKe29w7Q+xe6gXaJQ==}
     engines: {node: '>= 22'}
 
   '@intlify/message-compiler@9.14.5':
     resolution: {integrity: sha512-IHzgEu61/YIpQV5Pc3aRWScDcnFKWvQA9kigcINcCBXN8mbW+vk9SK+lDxA6STzKQsVJxUPg9ACC52pKKo3SVQ==}
     engines: {node: '>= 16'}
 
-  '@intlify/shared@11.4.25':
-    resolution: {integrity: sha512-Q60EqIc54FZHxMNgsud9FwQywPwhCzcB02OTfD8s4popoZn6AV24sV8MQkDzBb0Ll27v3YBp4KGwbbjnEsFEag==}
+  '@intlify/shared@11.4.26':
+    resolution: {integrity: sha512-+b/UdBLxrV/vsOJhs42egloedqh5gmxlQ7HAB9+PRG1XHHq78vK7Fb/Yn0zccLnUAWbKlncXyHWPx1HoIxJoiQ==}
     engines: {node: '>= 22'}
 
-  '@intlify/shared@12.0.0-alpha.16':
-    resolution: {integrity: sha512-Qlk9z5cQTuslw/SLIMlHvZOLCZ5AFWpfoWDlt3BF0HfXEHdz0dqVVF3DKhUZDjAy+16MePX4Fr3d8U2f+WytXw==}
+  '@intlify/shared@12.0.0-alpha.17':
+    resolution: {integrity: sha512-3PWoVzCIZFpxKnlE4ezWjlxwv0++Ryfcb7mVPKB/IqxUNom6mFmEku9gVtaDwChrlPi3tBBmiE0lR5oce5h14Q==}
     engines: {node: '>= 22'}
 
   '@intlify/shared@9.14.5':
@@ -6986,6 +6986,10 @@ packages:
     resolution: {integrity: sha512-myRT3DiWPHqho5PrJaIRyaMv2kgYf0mUVgBNOYMuCH5Ki1yEiQaf/ZJuQ62nvpc44wL5WDbTX7yGJi1Neevw8w==}
     engines: {node: '>= 0.6'}
 
+  negotiator@0.6.5:
+    resolution: {integrity: sha512-vW9jHoEh5h9LhFq1ty5UHkTKj41A4KXFxNhGt9NjLgftg+90zM0JztED16gRa9p+b/8R36ACwBTomlsQVgXnFQ==}
+    engines: {node: '>= 0.6'}
+
   neo-async@2.6.2:
     resolution: {integrity: sha512-Yd3UES5mWCSqR+qNT93S3UoYUkqAZ9lLg8a7g9rimsWmYGK8cVToA4/sF3RrshdyV3sAGMXVUmpMYOw+dLpOuw==}
 
@@ -7055,9 +7059,9 @@ packages:
   node-releases@2.0.27:
     resolution: {integrity: sha512-nmh3lCkYZ3grZvqcCH+fjmQ7X+H0OeZgP40OierEaAptX4XofMh5kwNbWh7lBduUzCcV/8kZ+NDLCwm2iorIlA==}
 
-  nodemailer@7.0.11:
-    resolution: {integrity: sha512-gnXhNRE0FNhD7wPSCGhdNh46Hs6nm+uTyg+Kq0cZukNQiYdnCsoQjodNP9BQVG9XrcK/v6/MgpAPBUFyzh9pvw==}
-    engines: {node: '>=6.0.0'}
+  nodemailer@10.1.4:
+    resolution: {integrity: sha512-EsMnOR2oRv4LGnWvHgcVYkkQ4O2j8KO4WTw6l+PHR4sOXo8SAgIraxtEnGDmotjbhv0hDsu3IuDIFZm8iXwO4A==}
+    engines: {node: '>=20.0.0'}
 
   nopt@6.0.0:
     resolution: {integrity: sha512-ZwLpbTgdhuZUnZzjd7nb1ZV+4DoiC6/sfiVKok72ym/4Tlf+DFdlHYmT2JPmcNNWV6Pi3SDf1kT+A4r9RTuT9g==}
@@ -11179,8 +11183,8 @@ snapshots:
 
   '@intlify/bundle-utils@9.0.0(vue-i18n@9.14.5(vue@3.5.26(typescript@5.9.3)))':
     dependencies:
-      '@intlify/message-compiler': 12.0.0-alpha.16
-      '@intlify/shared': 12.0.0-alpha.16
+      '@intlify/message-compiler': 12.0.0-alpha.17
+      '@intlify/shared': 12.0.0-alpha.17
       acorn: 8.15.0
       escodegen: 2.1.0
       estree-walker: 2.0.2
@@ -11196,9 +11200,9 @@ snapshots:
       '@intlify/message-compiler': 9.14.5
       '@intlify/shared': 9.14.5
 
-  '@intlify/message-compiler@12.0.0-alpha.16':
+  '@intlify/message-compiler@12.0.0-alpha.17':
     dependencies:
-      '@intlify/shared': 12.0.0-alpha.16
+      '@intlify/shared': 12.0.0-alpha.17
       source-map-js: 1.3.0
 
   '@intlify/message-compiler@9.14.5':
@@ -11206,9 +11210,9 @@ snapshots:
       '@intlify/shared': 9.14.5
       source-map-js: 1.2.1
 
-  '@intlify/shared@11.4.25': {}
+  '@intlify/shared@11.4.26': {}
 
-  '@intlify/shared@12.0.0-alpha.16': {}
+  '@intlify/shared@12.0.0-alpha.17': {}
 
   '@intlify/shared@9.14.5': {}
 
@@ -11216,8 +11220,8 @@ snapshots:
     dependencies:
       '@eslint-community/eslint-utils': 4.9.0(eslint@8.57.1)
       '@intlify/bundle-utils': 9.0.0(vue-i18n@9.14.5(vue@3.5.26(typescript@5.9.3)))
-      '@intlify/shared': 11.4.25
-      '@intlify/vue-i18n-extensions': 7.0.0(@intlify/shared@11.4.25)(@vue/compiler-dom@3.5.26)(vue-i18n@9.14.5(vue@3.5.26(typescript@5.9.3)))(vue@3.5.26(typescript@5.9.3))
+      '@intlify/shared': 11.4.26
+      '@intlify/vue-i18n-extensions': 7.0.0(@intlify/shared@11.4.26)(@vue/compiler-dom@3.5.26)(vue-i18n@9.14.5(vue@3.5.26(typescript@5.9.3)))(vue@3.5.26(typescript@5.9.3))
       '@rollup/pluginutils': 5.3.0(rollup@4.53.5)
       '@typescript-eslint/scope-manager': 8.50.0
       '@typescript-eslint/typescript-estree': 8.50.0(typescript@5.9.3)
@@ -11239,11 +11243,11 @@ snapshots:
       - supports-color
       - typescript
 
-  '@intlify/vue-i18n-extensions@7.0.0(@intlify/shared@11.4.25)(@vue/compiler-dom@3.5.26)(vue-i18n@9.14.5(vue@3.5.26(typescript@5.9.3)))(vue@3.5.26(typescript@5.9.3))':
+  '@intlify/vue-i18n-extensions@7.0.0(@intlify/shared@11.4.26)(@vue/compiler-dom@3.5.26)(vue-i18n@9.14.5(vue@3.5.26(typescript@5.9.3)))(vue@3.5.26(typescript@5.9.3))':
     dependencies:
       '@babel/parser': 7.28.5
     optionalDependencies:
-      '@intlify/shared': 11.4.25
+      '@intlify/shared': 11.4.26
       '@vue/compiler-dom': 3.5.26
       vue: 3.5.26(typescript@5.9.3)
       vue-i18n: 9.14.5(vue@3.5.26(typescript@5.9.3))
@@ -17289,7 +17293,7 @@ snapshots:
       minipass-fetch: 2.1.2
       minipass-flush: 1.0.7
       minipass-pipeline: 1.2.4
-      negotiator: 0.6.4
+      negotiator: 0.6.5
       promise-retry: 2.0.1
       socks-proxy-agent: 7.0.0
       ssri: 9.0.1
@@ -17498,6 +17502,8 @@ snapshots:
 
   negotiator@0.6.4: {}
 
+  negotiator@0.6.5: {}
+
   neo-async@2.6.2: {}
 
   no-case@3.0.4:
@@ -17554,7 +17560,7 @@ snapshots:
 
   node-releases@2.0.27: {}
 
-  nodemailer@7.0.11: {}
+  nodemailer@10.1.4: {}
 
   nopt@6.0.0:
     dependencies:
