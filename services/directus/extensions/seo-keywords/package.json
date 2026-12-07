@@ -18,7 +18,7 @@
     "dev": "directus-extension build -w --no-minify"
   },
   "devDependencies": {
-    "@directus/extensions-sdk": "^11.0.0",
+    "@directus/extensions-sdk": "^18.1.2",
     "@types/node": "^20.0.0",
     "typescript": "^5.0.0",
     "vue": "^3.3.0"
