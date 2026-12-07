@@ -82,7 +82,7 @@
     "@vitest/coverage-v8": "^4.0.15",
     "@vue/test-utils": "^2.4.6",
     "autoprefixer": "^10.4.19",
-    "dompurify": "^3.3.1",
+    "dompurify": "^3.5.0",
     "dotenv": "^17.2.3",
     "electron": "^28.0.0",
     "electron-builder": "^26.0.12",
