@@ -58,6 +58,6 @@
     "@fastify/static": "^9.0.0",
     "@sentry/node": "^10.32.1",
     "argon2": "^0.44.0",
-    "electron": "28.3.3"
+    "electron": "42.11.16"
   }
 }
