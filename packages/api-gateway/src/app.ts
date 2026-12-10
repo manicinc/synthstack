@@ -6,7 +6,7 @@
  */
 
 import Fastify from 'fastify';
-import type { FastifyInstance, FastifyServerOptions } from 'fastify';
+import type { FastifyError, FastifyInstance, FastifyServerOptions } from 'fastify';
 import cors from '@fastify/cors';
 import helmet from '@fastify/helmet';
 import rateLimit from '@fastify/rate-limit';
@@ -196,6 +196,8 @@ async function registerPlugins(app: FastifyInstance, options: AppOptions): Promi
   await app.register(cors, {
     origin: options.corsOrigins ?? defaultConfig.corsOrigins,
     credentials: true,
+    // @fastify/cors 10 narrowed the default methods to GET,HEAD,POST; keep the full set.
+    methods: ['GET', 'HEAD', 'PUT', 'PATCH', 'POST', 'DELETE', 'OPTIONS'],
     allowedHeaders: [
       'Content-Type',
       'Authorization',
@@ -443,7 +445,7 @@ async function registerRoutes(app: FastifyInstance, options: AppOptions): Promis
  * Setup error handler
  */
 function setupErrorHandler(app: FastifyInstance): void {
-  app.setErrorHandler((error, request, reply) => {
+  app.setErrorHandler((error: FastifyError, request, reply) => {
     // Log error
     app.log.error(error);
 
