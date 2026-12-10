@@ -312,7 +312,7 @@ const demoAuthPlugin: FastifyPluginAsync = async (server: FastifyInstance) => {
 
 export default fp(demoAuthPlugin, {
   name: 'demo-auth',
-  fastify: '4.x',
+  fastify: '5.x',
 });
 
 // =====================================================
