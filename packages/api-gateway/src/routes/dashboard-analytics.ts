@@ -144,7 +144,7 @@ export default async function dashboardAnalyticsRoutes(fastify: FastifyInstance)
       updateResponseTime(durationMs)
       
       fastify.log.info({
-        route: request.routerPath,
+        route: request.routeOptions.url,
         method: request.method,
         statusCode: reply.statusCode,
         durationMs,
@@ -157,7 +157,7 @@ export default async function dashboardAnalyticsRoutes(fastify: FastifyInstance)
   fastify.addHook('onError', async (request, _reply, error) => {
     analyticsMetrics.errorCount++
     fastify.log.error({
-      route: request.routerPath,
+      route: request.routeOptions.url,
       method: request.method,
       userId: (request as any).user?.id,
       error: error.message,

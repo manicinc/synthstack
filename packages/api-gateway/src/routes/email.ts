@@ -34,7 +34,7 @@ export default async function emailRoutes(fastify: FastifyInstance) {
 
     await emailService.trackClick(messageId, url, ip, userAgent);
 
-    reply.redirect(302, url);
+    reply.redirect(url, 302);
   });
 
   // Admin: Email stats
