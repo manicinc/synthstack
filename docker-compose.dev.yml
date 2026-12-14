@@ -7,8 +7,14 @@ services:
   # =========================================
   # PostgreSQL Database
   # =========================================
+  # A postgres-data volume first created by the old postgres:16-alpine image
+  # sorts text in byte order (musl has no locale data), while this glibc image
+  # sorts en_US.utf8 by linguistic rules. Before reusing such a volume, run
+  #   REINDEX DATABASE synthstack;
+  #   ALTER DATABASE synthstack REFRESH COLLATION VERSION;
+  # or recreate it: docker compose -f docker-compose.dev.yml down -v
   postgres:
-    image: postgres:16-alpine
+    image: pgvector/pgvector:0.8.7-pg16-bookworm
     container_name: synthstack-postgres
     restart: unless-stopped
     ports:

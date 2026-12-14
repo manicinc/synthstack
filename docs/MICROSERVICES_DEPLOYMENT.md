@@ -425,7 +425,7 @@ services:
     restart: always
 
   postgres:
-    image: pgvector/pgvector:pg15
+    image: pgvector/pgvector:0.8.7-pg15-bookworm
     environment:
       POSTGRES_DB: synthstack
       POSTGRES_USER: synthstack

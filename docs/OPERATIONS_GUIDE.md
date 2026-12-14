@@ -201,7 +201,7 @@ services:
     build: ./packages/ml-service
     ports: ["8001:8000"]
   postgres:
-    image: pgvector/pgvector:pg15
+    image: pgvector/pgvector:0.8.7-pg15-bookworm
   redis:
     image: redis:7-alpine
   qdrant:
@@ -285,7 +285,7 @@ services:
       - ML_SERVICE_URL=https://ml.example.com:8001
       - QDRANT_URL=https://ml.example.com:6333
   postgres:
-    image: pgvector/pgvector:pg15
+    image: pgvector/pgvector:0.8.7-pg15-bookworm
   redis:
     image: redis:7-alpine
   directus:
